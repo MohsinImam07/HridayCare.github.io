@@ -51,10 +51,10 @@ The app trains a **Logistic Regression** model (with class balancing) on the Fra
 
  Home / Input Form | Prediction Result 
 -------------------|-------------------
-(<img width="690" height="882" alt="Screenshot (1) hc1" src="https://github.com/user-attachments/assets/b0b75b35-75ec-49d2-801b-1b6c956535c6" />)
+<img width="690" height="882" alt="Screenshot (1) hc1" src="https://github.com/user-attachments/assets/b0b75b35-75ec-49d2-801b-1b6c956535c6" />
 
 
-  (<img width="688" height="871" alt="Screenshot (2) hc2" src="https://github.com/user-attachments/assets/49e4af53-f0bd-4614-bd3b-c3b46ca8dfa7" />)
+  <img width="688" height="871" alt="Screenshot (2) hc2" src="https://github.com/user-attachments/assets/49e4af53-f0bd-4614-bd3b-c3b46ca8dfa7" />
  
 
 
