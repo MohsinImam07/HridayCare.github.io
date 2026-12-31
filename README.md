@@ -118,8 +118,11 @@ Create a new branch (git checkout -b feature/your-feature)
 Make your changes
 Submit a Pull Request
 
-Acknowledgements
+Acknowledgements/Sources:
 
 Framingham Heart Study data
 Streamlit team for the excellent framework
 scikit-learn community
+https://raw.githubusercontent.com/GauravPadawe/Framingham-Heart-Study/master/framingham.csv
+kaggle.com
+who.int
