@@ -45,16 +45,17 @@ The app trains a **Logistic Regression** model (with class balancing) on the Fra
 - Runs fully offline after setup (no account or internet required)
 - Lightweight and easy to run on any computer
 
----
+
+
 
 ## Screenshots
 
- Home / Input Form | Prediction Result 
--------------------|-------------------
-<img width="690" height="882" alt="Screenshot (1) hc1" src="https://github.com/user-attachments/assets/b0b75b35-75ec-49d2-801b-1b6c956535c6" />
+ Home / Input Form      |        Prediction Result 
+<img width="855" height="910" alt="image" src="https://github.com/user-attachments/assets/712984d5-d4fc-480d-8aea-6e0fb853f17b" />
+<img width="845" height="903" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/68640c55-d86f-48ac-8e5d-a36cd37a063d" />
 
 
-  <img width="688" height="871" alt="Screenshot (2) hc2" src="https://github.com/user-attachments/assets/49e4af53-f0bd-4614-bd3b-c3b46ca8dfa7" />
+
  
 
 
@@ -94,12 +95,12 @@ python -m streamlit run app.py
 
 
 Tech Stack:
-| Component | Technology |
-| --- | --- |
-| Frontend | Streamlit |
-| Machine Learning | scikit-learn (Logistic Regression) |
-| Data Handling | pandas + numpy |
-| Dataset | Framingham Heart Study |
+|     Component     |     Technology    |
+
+|      Frontend     |      Streamlit     |
+| Machine Learning  | scikit-learn (Logistic Regression) |
+|   Data Handling   |    pandas + numpy  |
+|       Dataset     | Framingham Heart Study |
 
 Dataset: The model is trained on the public Framingham Heart Study dataset (subset with ~4,240 observations).
 Key variables include demographic, lifestyle, and clinical measurements used to predict 10-year coronary heart disease risk (TenYearCHD).
@@ -126,3 +127,6 @@ scikit-learn community
 https://raw.githubusercontent.com/GauravPadawe/Framingham-Heart-Study/master/framingham.csv
 kaggle.com
 who.int
+
+
+This repository has been acrhived.
