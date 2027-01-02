@@ -42,7 +42,7 @@ The app trains a **Logistic Regression** model (with class balancing) on the Fra
 - Makes heart-disease risk estimation accessible to everyone
 - Helps students and learners understand real-world cardiovascular risk models
 - Demonstrates a complete ML workflow: data → preprocessing → model → interactive web app
-- Runs fully offline after setup (no account or internet required)
+- Internet connection required & no account required
 - Lightweight and easy to run on any computer
 
 
